@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Length Unit Converter</string>
+    <string name="enter_value">Enter Value</string>
+    <string name="enter_value_hint">Enter a positive number</string>
+    <string name="from_unit">Convert From</string>
+    <string name="to_unit">Convert To</string>
+    <string name="convert">CONVERT</string>
+    <string name="clear">CLEAR</string>
+    <string name="result">Result</string>
+    <string name="instructions_title">How to Use</string>
+    <string name="instructions_text">1. Enter a positive number in the input field\n2. Select the unit you want to convert from\n3. Select the unit you want to convert to\n4. Tap CONVERT or the conversion will happen automatically\n\nSupported units: Metre, Millimetre, Mile, Foot</string>
+</resources>
